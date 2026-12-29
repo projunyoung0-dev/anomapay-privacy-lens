@@ -193,14 +193,16 @@ BNB Privacy Hackathon · AnomaPay track
 ### 2.3 Korean launch post (optional, for your own audience)
 
 ```
-퍼블릭 체인에서 결제 한 번이 세상에 알려주는 것: 누가 누구에게, 얼마를, 언제 — 그리고 당신의 전체 거래 내역까지.
+퍼블릭 체인에서 결제 한 번이 알려주는 것: 누가 누구에게, 얼마를 — 그리고 전체 거래 내역까지.
 
-Privacy Lens는 일반 ERC-20 전송과 AnomaPay 실드 결제를 나란히 비교하는 교육용 시뮬레이터입니다. 노출 점수 93 → 11, 10초면 차이를 느낄 수 있습니다.
+Privacy Lens는 일반 ERC-20 전송과 AnomaPay 실드 결제를 나란히 비교하는 시뮬레이터. 노출 점수 93 → 11.
 
 🔗 https://projunyoung0-dev.github.io/anomapay-privacy-lens/
 
-지갑 키·자금 요청 없음 · 모든 데이터는 합성 예시
+지갑 키·자금 요청 없음 · 데이터는 합성 예시
 ```
+
+(X weighted length: 268 / 280 — the earlier longer Korean draft was 338 weighted because Hangul counts double, so it was trimmed to fit. The English launch post §2.1 is 257 weighted; thread 6/6 is 276 weighted, both within 280.)
 
 ---
 
